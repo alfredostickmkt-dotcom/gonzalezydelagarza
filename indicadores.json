@@ -2,12 +2,12 @@
  "nota": "Tipo de cambio, UDIS e INPC se actualizan automaticamente desde Banxico; UMA, salario minimo y recargos se actualizan manualmente. Confirma en la fuente oficial.",
  "datos": [
   [
-   "Tipo de cambio al 08/12/26",
-   "19.9158"
+   "Tipo de cambio al 09/12/26",
+   "19.7590"
   ],
   [
-   "UDIS al 09/12/26",
-   "8.977573"
+   "UDIS al 10/12/26",
+   "8.980803"
   ],
   [
    "UMA diaria",
@@ -18,8 +18,8 @@
    "2.07 %"
   ],
   [
-   "INPC octubre",
-   "147.026"
+   "INPC noviembre",
+   "148.176"
   ],
   [
    "SM zona frontera",
